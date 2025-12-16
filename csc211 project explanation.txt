@@ -1,0 +1,29 @@
+Fields (similar to the other classes, which contain product categories):
+- String name -> product name
+- double price -> product price
+- Constructor initializes these fields.
+- Getter methods:
+- getName() -> returns the product’s name
+- getPrice() -> returns the product’s price
+
+
+
+
+The User class demonstrates inheritance (similar to admin class):
+- class User
+- Base (parent) class.
+- Contains one field: String username.
+- Constructor initializes the username when a new User is created.
+
+
+
+The Order class models a shopping order built from a list of Product objects (the cart).
+- Field:
+- List<Product> cart → stores all products added to the order.
+- Constructor:
+- Order(List<Product> cart) → initializes the order with a given cart.
+- Methods:
+- calculateSubtotal() -> sums up the prices of all products in the cart using Java Streams.
+- applyTax(double taxRate) -> calculates tax based on the subtotal and a given rate (e.g., 0.10 for 10%).
+- applyShipping(double shippingFee) -> returns a fixed shipping cost.
+- calculateTotal(double taxRate, double shippingFee) -> computes the final total by adding subtotal, tax, and shipping.
